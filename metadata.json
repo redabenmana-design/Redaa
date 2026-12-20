@@ -1,0 +1,6 @@
+{
+  "name": "OrderRadar",
+  "description": "Smart driver order recognition, payout rule evaluation, and in-app auto-accept assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
